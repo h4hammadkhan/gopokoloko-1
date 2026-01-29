@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="192.326" height="102.768" viewBox="0 0 192.326 102.768">
+  <defs>
+    <filter id="Rectangle_1453" x="0" y="0" width="192.326" height="102.768" filterUnits="userSpaceOnUse">
+      <feOffset dy="8" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feFlood flood-opacity="0.161"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g id="Group_11430" data-name="Group 11430" transform="translate(-219.674 -400)">
+    <g transform="matrix(1, 0, 0, 1, 219.67, 400)" filter="url(#Rectangle_1453)">
+      <rect id="Rectangle_1453-2" data-name="Rectangle 1453" width="168.326" height="78.768" transform="translate(12 4)" fill="#fff"/>
+    </g>
+    <path id="Path_2638" data-name="Path 2638" d="M379.756,136.581H410.72v-2.774a2.5,2.5,0,0,1,0-4.992v-2.651a2.5,2.5,0,0,1,0-4.992v-2.65a2.5,2.5,0,0,1,0-4.992v-2.65a2.5,2.5,0,0,1,0-4.992v-2.65a2.5,2.5,0,0,1,0-4.992V95.594a2.5,2.5,0,0,1,0-4.992v-2.65a2.5,2.5,0,0,1,0-4.992v-2.65a2.5,2.5,0,0,1,0-4.992v-2.65a2.5,2.5,0,0,1,0-4.992v-2.65a2.5,2.5,0,0,1,0-4.992V57.813H379.756Z" transform="translate(-4.719 346.187)" fill="#fff"/>
+    <path id="Path_2639" data-name="Path 2639" d="M83,57.813H49.975v2.774a2.5,2.5,0,1,1,0,4.992v2.65a2.5,2.5,0,1,1,0,4.992v2.65a2.5,2.5,0,1,1,0,4.992v2.65a2.5,2.5,0,1,1,0,4.992v2.65a2.5,2.5,0,1,1,0,4.992V98.8a2.5,2.5,0,1,1,0,4.992v2.65a2.5,2.5,0,1,1,0,4.992v2.65a2.5,2.5,0,1,1,0,4.992v2.65a2.5,2.5,0,1,1,0,4.992v2.651a2.5,2.5,0,1,1,0,4.992v2.219H83Z" transform="translate(178.717 346.187)" fill="#701a36"/>
+    <text id="_25_OFF_DISCOUNT" data-name="25% OFF
+DISCOUNT" transform="translate(247.674 443.5) rotate(90)" fill="#fff" font-size="10" font-family="Poppins-Regular, Poppins"><tspan x="-20" y="0">25% OFF</tspan><tspan x="-25" y="12">DISCOUNT</tspan></text>
+    <g id="Group_11429" data-name="Group 11429" transform="translate(267.529 412.093)">
+      <path id="Path_2640" data-name="Path 2640" d="M141.478,89.231l-5.166,2.716L137.3,86.2l-4.179-4.074,5.775-.839,2.583-5.233,2.583,5.233,5.775.839L145.657,86.2l.987,5.752Z" transform="translate(-133.12 -76.049)" fill="#701a36"/>
+      <path id="Path_2641" data-name="Path 2641" d="M385.332,89.231l-5.166,2.716.987-5.752-4.179-4.074,5.775-.839,2.583-5.233,2.583,5.233,5.775.839L389.511,86.2l.987,5.752Z" transform="translate(-268.76 -76.049)" fill="#701a36"/>
+    </g>
+    <text id="COUPON" transform="translate(295.494 425.324)" fill="#701a36" font-size="16" font-family="Poppins-Regular, Poppins"><tspan x="0" y="0">COUPON</tspan></text>
+    <path id="Path_2642" data-name="Path 2642" d="M403.413,146.521v-4.365A4.11,4.11,0,0,1,399.8,140H304.743l-26.489,23.292,26.489,23.292h94.979a4.107,4.107,0,0,1,3.69-2.309v-4.364a4.11,4.11,0,1,1,0-8.221v-4.364a4.11,4.11,0,1,1,0-8.221v-4.364a4.11,4.11,0,1,1,0-8.221Z" transform="translate(2.587 291.324)" fill="#701a36"/>
+    <text id="_250_" data-name="250$" transform="translate(322.101 462.117)" fill="#fff" font-size="22" font-family="Poppins-Medium, Poppins" font-weight="500"><tspan x="0" y="0">250$</tspan></text>
+  </g>
+</svg>

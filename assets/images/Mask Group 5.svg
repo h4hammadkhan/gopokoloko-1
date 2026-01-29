@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="430" height="932" viewBox="0 0 430 932">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_1495" data-name="Rectangle 1495" width="430" height="932" fill="#fff" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+  </defs>
+  <g id="Mask_Group_5" data-name="Mask Group 5" clip-path="url(#clip-path)">
+    <ellipse id="Ellipse_104" data-name="Ellipse 104" cx="172.5" cy="173.5" rx="172.5" ry="173.5" transform="translate(202 -124)" fill="#fff" stroke="#a30100" stroke-width="40"/>
+    <ellipse id="Ellipse_105" data-name="Ellipse 105" cx="113.5" cy="114" rx="113.5" ry="114" transform="translate(259 -65)" fill="#fff" stroke="#19246a" stroke-width="30"/>
+    <rect id="Rectangle_1417" data-name="Rectangle 1417" width="431" height="932" fill="#fff"/>
+  </g>
+</svg>

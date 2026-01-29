@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="33.941" height="33.941" viewBox="0 0 33.941 33.941">
+  <g id="Group_11648" data-name="Group 11648" transform="translate(525.06 -4964.939)">
+    <g id="Group_11454" data-name="Group 11454" transform="translate(-528.242 4982.264) rotate(-45)">
+      <path id="Path_2654" data-name="Path 2654" d="M23.875,14.625A3.126,3.126,0,0,1,27,11.5V10.25C27,5.25,25.75,4,20.75,4H8.25C3.25,4,2,5.25,2,10.25v.625A3.126,3.126,0,0,1,5.125,14l-.087.695-.337.879A3,3,0,0,1,2,17.125v.625C2,22.75,3.25,24,8.25,24h12.5c5,0,6.25-1.25,6.25-6.25A3.126,3.126,0,0,1,23.875,14.625Z" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      <path id="Path_2655" data-name="Path 2655" d="M10,4V20.272" transform="translate(2 2)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" stroke-dasharray="5 5"/>
+    </g>
+    <path id="Path_2709" data-name="Path 2709" d="M6.351-6.109,21.176,5.62,7,20.751-5.815,4.922Z" transform="translate(-515 4975)" fill="#fff"/>
+    <path id="Path_2711" data-name="Path 2711" d="M-520.815,4980.513s-4.145,4.18,1.17,6.812,11.095-2.58,11.095-2.58Z" fill="#fff"/>
+    <path id="Path_2712" data-name="Path 2712" d="M-512.042,4988.856s7.406-4.15,2.091-6.781-12.4,1.761-12.4,1.761Z" transform="translate(4026.167 2863.549) rotate(59)" fill="#fff"/>
+    <path id="Path_2713" data-name="Path 2713" d="M-520.139,4992.008s12.075-9.127,6.76-11.759a7.04,7.04,0,0,0-8.63,1.326Z" transform="translate(4032.167 2849.549) rotate(59)" fill="#fff"/>
+    <path id="Path_2714" data-name="Path 2714" d="M-520.139,4992.008s8.5-8.988,3.188-11.619-5.058,1.186-5.058,1.186Z" transform="translate(4041.167 2857.549) rotate(59)" fill="#fff"/>
+  </g>
+</svg>

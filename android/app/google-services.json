@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "7436087241",
+    "project_id": "gopokoloko-client-prod-c8dc8",
+    "storage_bucket": "gopokoloko-client-prod-c8dc8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:7436087241:android:c623266a9ae16693a10218",
+        "android_client_info": {
+          "package_name": "com.gopokoloko.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "7436087241-j1987li2ra6rfpf2evi5gpb9dllu2gp3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.gopokoloko.app",
+            "certificate_hash": "9f2fdee2ff58f7519ead0ffd02b13a4dc6c9f3c7"
+          }
+        },
+        {
+          "client_id": "7436087241-4r4gqh5aketjhp7gh5miv1kv75iv7keo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCIDgZEtaHuELfoFzx54G9vFLJvcwIn7nY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "7436087241-4r4gqh5aketjhp7gh5miv1kv75iv7keo.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "7436087241-4funperubp5jlnuq8v1lpfpsf9a7g5rb.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.gopokoloko.app"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

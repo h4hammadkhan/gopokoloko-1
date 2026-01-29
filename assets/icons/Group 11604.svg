@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="15.875" height="26.649" viewBox="0 0 15.875 26.649">
+  <defs>
+    <clipPath id="clip-path">
+      <path id="Icon_material-notifications-none" data-name="Icon material-notifications-none" d="M13.938,23.1a1.99,1.99,0,0,0,1.984-1.984H11.953A1.99,1.99,0,0,0,13.938,23.1Zm5.953-5.953V12.184c0-3.046-1.617-5.6-4.465-6.271V5.238a1.488,1.488,0,1,0-2.977,0v.675c-2.838.675-4.465,3.215-4.465,6.271v4.961L6,19.129v.992H21.875v-.992Zm-1.984.992H9.969V12.184c0-2.461,1.5-4.465,3.969-4.465s3.969,2,3.969,4.465Z" transform="translate(-6 -3.75)" fill="#667080"/>
+    </clipPath>
+  </defs>
+  <g id="Group_11604" data-name="Group 11604" transform="translate(-386.646 -33.351)">
+    <path id="Icon_material-notifications-none-2" data-name="Icon material-notifications-none" d="M13.938,23.1a1.99,1.99,0,0,0,1.984-1.984H11.953A1.99,1.99,0,0,0,13.938,23.1Zm5.953-5.953V12.184c0-3.046-1.617-5.6-4.465-6.271V5.238a1.488,1.488,0,1,0-2.977,0v.675c-2.838.675-4.465,3.215-4.465,6.271v4.961L6,19.129v.992H21.875v-.992Zm-1.984.992H9.969V12.184c0-2.461,1.5-4.465,3.969-4.465s3.969,2,3.969,4.465Z" transform="translate(380.646 29.601)" fill="#03071d"/>
+    <g id="Mask_Group_1" data-name="Mask Group 1" transform="translate(386.646 33.351)" clip-path="url(#clip-path)">
+      <rect id="Rectangle_1396" data-name="Rectangle 1396" width="7.221" height="3.611" transform="translate(4.327 16.895)" fill="#a22020"/>
+    </g>
+    <circle id="Ellipse_128" data-name="Ellipse 128" cx="1.5" cy="1.5" r="1.5" transform="translate(393 51)" fill="#a22020"/>
+  </g>
+</svg>
